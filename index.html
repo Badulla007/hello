@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Badulla Kalagotla — AWS Cloud Engineer. A cinematic portfolio.">
+<meta name="theme-color" content="#0a0a08">
+<title>Badulla Kalagotla — Cloud Engineer / Vol. 01</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='Georgia' font-weight='bold' fill='%23f5efe0'>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ GRAIN OVERLAY ============ -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ FLASHLIGHT (Desktop reveal) ============ -->
+<div class="flashlight" id="flashlight" aria-hidden="true"></div>
+
+<!-- ============ CINEMATIC PRELOADER ============ -->
+<div class="preloader" id="preloader">
+    <div class="pl-top">
+        <span class="pl-meta">VOL.01 — 2025</span>
+        <span class="pl-meta">A CINEMATIC PORTFOLIO</span>
+    </div>
+    <div class="pl-center">
+        <div class="pl-title" id="plTitle">
+            <span>B</span><span>A</span><span>D</span><span>U</span><span>L</span><span>L</span><span>A</span>
+        </div>
+        <div class="pl-sub">An editorial on cloud, systems &amp; craft</div>
+    </div>
+    <div class="pl-bottom">
+        <div class="pl-count" id="plCount">00</div>
+        <div class="pl-bar"><div class="pl-bar-fill" id="plBarFill"></div></div>
+        <div class="pl-label">LOADING</div>
+    </div>
+    <div class="pl-curtain curtain-top"></div>
+    <div class="pl-curtain curtain-bottom"></div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+    <div class="header-inner">
+        <a href="#home" class="logo">
+            <span class="logo-mark">BK</span>
+            <span class="logo-text">Badulla Kalagotla</span>
+        </a>
+        <div class="header-meta">
+            <span class="live-dot"></span>
+            <span>Available · Hyderabad, IN</span>
+        </div>
+        <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">
+            <span>Index</span>
+            <div class="menu-lines"><span></span><span></span></div>
+        </button>
+    </div>
+</header>
+
+<!-- ============ FULLSCREEN NAV ============ -->
+<div class="nav-overlay" id="navOverlay">
+    <div class="nav-inner">
+        <div class="nav-left">
+            <span class="nav-label">Chapters</span>
+            <ul class="nav-list">
+                <li data-num="01"><a href="#home">Opening</a></li>
+                <li data-num="02"><a href="#about">The Engineer</a></li>
+                <li data-num="03"><a href="#skills">The Toolkit</a></li>
+                <li data-num="04"><a href="#projects">The Work</a></li>
+                <li data-num="05"><a href="#learning">The Horizon</a></li>
+                <li data-num="06"><a href="#contact">Collaborate</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <div class="nav-block">
+                <span class="nav-label">Elsewhere</span>
+                <a href="https://github.com/maxi00602" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/badulla/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                <a href="mailto:badullabadulla299@gmail.com">Email ↗</a>
+            </div>
+            <div class="nav-block">
+                <span class="nav-label">Status</span>
+                <p>Seeking entry-level cloud &amp; DevOps roles. Open to relocation and remote collaboration.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<main>
+
+    <!-- ============ HERO / OPENING ============ -->
+    <section id="home" class="hero">
+        <div class="hero-rail hero-rail-top">
+            <span>FEATURE / 01</span>
+            <span class="hero-rail-line"></span>
+            <span>CLOUD ENGINEERING</span>
+        </div>
+
+        <div class="hero-grid">
+            <aside class="hero-caption">
+                <span class="caption-num">N° 001</span>
+                <p>
+                    "I don't just read about systems — I <em>build</em> them.
+                    Every lab is a question answered in production."
+                </p>
+                <span class="caption-sig">— B.K.</span>
+            </aside>
+
+            <div class="hero-center">
+                <div class="hero-eyebrow">
+                    <span class="eye-tag">The Cloud Issue</span>
+                    <span class="eye-date">2025 / Hyderabad</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="line line-1">
+                        <span class="word"><span>Build</span></span>
+                        <span class="word italic"><span>er</span></span>
+                        <span class="word"><span>of</span></span>
+                    </span>
+                    <span class="line line-2">
+                        <span class="word outline"><span>Invisible</span></span>
+                    </span>
+                    <span class="line line-3">
+                        <span class="word"><span>Infra</span></span><span class="word accent"><span>.</span></span>
+                        <span class="word"><span>structure</span></span>
+                    </span>
+                </h1>
+
+                <div class="hero-footer">
+                    <div class="hf-item">
+                        <span class="hf-label">The Author</span>
+                        <strong>Badulla Kalagotla</strong>
+                        <small>AWS Cloud Engineer</small>
+                    </div>
+                    <div class="hf-item">
+                        <span class="hf-label">Est.</span>
+                        <strong>B.Tech, CSE</strong>
+                        <small>Learning in public</small>
+                    </div>
+                    <div class="hf-item">
+                        <span class="hf-label">Signal</span>
+                        <strong class="live"><span class="live-dot"></span>Open to work</strong>
+                        <small>Entry-level · DevOps / Cloud</small>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="hero-portrait">
+                <div class="portrait-frame">
+                    <img src="images/image.jpg" alt="Portrait of Badulla Kalagotla" id="heroImg">
+                    <span class="portrait-tag">PLATE I</span>
+                    <span class="portrait-caption">"Shot on location, in the terminal."</span>
+                </div>
+                <div class="portrait-arrow">
+                    <svg viewBox="0 0 60 30" fill="none"><path d="M2 15 Q 20 2, 40 15 T 58 15" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M52 10 L58 15 L52 20" stroke="currentColor" stroke-width="1.2" fill="none"/></svg>
+                    <span>that's me</span>
+                </div>
+            </aside>
+        </div>
+
+        <div class="marquee">
+            <div class="marquee-track">
+                <span>AWS ✦ EC2 ✦ VPC ✦ Lambda ✦ DynamoDB ✦ Terraform ✦ Docker ✦ Kubernetes ✦ Jenkins ✦ Linux ✦ CI/CD ✦</span>
+                <span>AWS ✦ EC2 ✦ VPC ✦ Lambda ✦ DynamoDB ✦ Terraform ✦ Docker ✦ Kubernetes ✦ Jenkins ✦ Linux ✦ CI/CD ✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CHAPTER 02 — ABOUT ============ -->
+    <section id="about" class="chapter">
+        <div class="chapter-head">
+            <div class="chapter-num">
+                <span>CHAPTER</span>
+                <strong>02</strong>
+            </div>
+            <h2 class="chapter-title">
+                The <em>Engineer</em><br>
+                behind the <span class="outline">terminal</span>.
+            </h2>
+            <div class="chapter-meta">
+                <span>— A short profile</span>
+                <span>pp. 02 – 03</span>
+            </div>
+        </div>
+
+        <div class="about-layout">
+            <div class="about-col-lead">
+                <span class="drop-cap-wrap">
+                    <span class="drop-cap">B</span>adulla Kalagotla is a B.Tech Computer Science graduate
+                    with a quiet obsession for how modern systems actually work —
+                    not in theory, but under load, at 3 AM, when something breaks.
+                </span>
+                <p>He learns by building. Every project is a question — <em>how does this really work in production?</em> — that becomes a deployed lab: networking, IAM, infrastructure as code, containers, pipelines.</p>
+                <p>Currently seeking an <strong>entry-level DevOps or AWS Cloud role</strong> where craft matters and curiosity is rewarded.</p>
+            </div>
+
+            <div class="about-col-side">
+                <div class="pullquote reveal-flash">
+                    <span class="pq-mark">"</span>
+                    <p>The best way to understand infrastructure is to break it, fix it, then automate the fix.</p>
+                </div>
+
+                <div class="stat-list">
+                    <div class="stat">
+                        <strong>07+</strong>
+                        <span>Hands-on labs</span>
+                    </div>
+                    <div class="stat">
+                        <strong>04</strong>
+                        <span>Core domains</span>
+                    </div>
+                    <div class="stat">
+                        <strong>∞</strong>
+                        <span>Terminal hours</span>
+                    </div>
+                </div>
+
+                <div class="info-grid reveal-flash">
+                    <div><span>Based</span><strong>Hyderabad, IN</strong></div>
+                    <div><span>Focus</span><strong>AWS / DevOps</strong></div>
+                    <div><span>Education</span><strong>B.Tech, CSE</strong></div>
+                    <div><span>Status</span><strong class="live-text">Open to work</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CHAPTER 03 — SKILLS ============ -->
+    <section id="skills" class="chapter chapter-dark">
+        <div class="chapter-head">
+            <div class="chapter-num">
+                <span>CHAPTER</span>
+                <strong>03</strong>
+            </div>
+            <h2 class="chapter-title">
+                A <span class="outline">toolkit</span><br>
+                sharpened in <em>practice</em>.
+            </h2>
+            <div class="chapter-meta">
+                <span>— The instruments</span>
+                <span>pp. 04 – 05</span>
+            </div>
+        </div>
+
+        <div class="skills-editorial">
+            <article class="skill-row reveal-flash">
+                <div class="skill-index">01 / Cloud</div>
+                <h3 class="skill-head">Amazon <em>Web</em> Services</h3>
+                <p class="skill-desc">Core services for compute, storage, identity, and networking. Deployed through console and IaC.</p>
+                <div class="skill-tags">
+                    <span>EC2</span><span>S3</span><span>IAM</span><span>RDS</span><span>Lambda</span>
+                    <span>DynamoDB</span><span>VPC Flow Logs</span><span>Route 53</span>
+                    <span>Global Accelerator</span><span>Load Balancers</span>
+                </div>
+            </article>
+
+            <article class="skill-row reveal-flash">
+                <div class="skill-index">02 / Networking</div>
+                <h3 class="skill-head"><em>The</em> invisible wiring</h3>
+                <p class="skill-desc">From OSI layers to multi-VPC peering — the plumbing that makes the cloud possible.</p>
+                <div class="skill-tags">
+                    <span>OSI Model</span><span>IP Addressing</span><span>Protocols</span><span>DNS</span>
+                    <span>NAT Gateway</span><span>NACL</span><span>VPC Peering</span>
+                    <span>Transit Gateway</span><span>VPN</span>
+                </div>
+            </article>
+
+            <article class="skill-row reveal-flash">
+                <div class="skill-index">03 / DevOps</div>
+                <h3 class="skill-head">Automation <em>&amp;</em> delivery</h3>
+                <p class="skill-desc">Pipelines, containers, and orchestration — turning manual toil into repeatable workflows.</p>
+                <div class="skill-tags">
+                    <span>Git</span><span>GitHub</span><span>Docker</span><span>Jenkins</span>
+                    <span>Kubernetes</span><span>Terraform</span><span>CI/CD</span>
+                </div>
+            </article>
+
+            <article class="skill-row reveal-flash">
+                <div class="skill-index">04 / Linux</div>
+                <h3 class="skill-head">The <em>operator's</em> shell</h3>
+                <p class="skill-desc">Daily driver. Where every real system lives, breathes, and occasionally misbehaves.</p>
+                <div class="skill-tags">
+                    <span>File Management</span><span>Permissions</span><span>Process Management</span>
+                    <span>User Management</span><span>Storage Management</span><span>Service Management</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ============ CHAPTER 04 — PROJECTS ============ -->
+    <section id="projects" class="chapter">
+        <div class="chapter-head">
+            <div class="chapter-num">
+                <span>CHAPTER</span>
+                <strong>04</strong>
+            </div>
+            <h2 class="chapter-title">
+                Selected <em>work</em>,<br>
+                <span class="outline">built</span> to be studied.
+            </h2>
+            <div class="chapter-meta">
+                <span>— Field notes from labs</span>
+                <span>pp. 06 – 09</span>
+            </div>
+        </div>
+
+        <!-- Featured Project 01 -->
+        <article class="feature-project reveal-flash">
+            <div class="fp-meta">
+                <span class="fp-num">Project / 01</span>
+                <span class="fp-year">2025</span>
+            </div>
+            <div class="fp-grid">
+                <div class="fp-text">
+                    <h3 class="fp-title">A <em>multi-tier</em><br>architecture, <span class="outline">deployed</span>.</h3>
+                    <p class="fp-lead">Separate web, application, and database layers across private and public subnets — the classic textbook pattern, built by hand.</p>
+                    <p>Configured VPC, subnets, routing tables, security groups, and secure inter-tier connectivity. The kind of lab that makes diagrams stop being abstract.</p>
+                    <div class="fp-tags">
+                        <span>AWS</span><span>EC2</span><span>VPC</span><span>Subnets</span>
+                        <span>Security Groups</span><span>RDS MySQL</span>
+                    </div>
+                </div>
+                <div class="fp-visual">
+                    <div class="arch-diagram">
+                        <div class="arch-node">User</div>
+                        <div class="arch-line"></div>
+                        <div class="arch-node accent">Web Tier<small>EC2 · Nginx</small></div>
+                        <div class="arch-line"></div>
+                        <div class="arch-node amber">App Tier<small>EC2 · Backend</small></div>
+                        <div class="arch-line"></div>
+                        <div class="arch-node red">Database<small>RDS · MySQL</small></div>
+                    </div>
+                    <span class="fp-plate">PLATE II</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Featured Project 02 -->
+        <article class="feature-project reverse reveal-flash">
+            <div class="fp-meta">
+                <span class="fp-num">Project / 02</span>
+                <span class="fp-year">2025</span>
+            </div>
+            <div class="fp-grid">
+                <div class="fp-text">
+                    <h3 class="fp-title"><em>Serverless</em>, from<br>bucket to <span class="outline">database</span>.</h3>
+                    <p class="fp-lead">A student management portal with no servers to patch — static frontend, API Gateway, Lambda handlers, and DynamoDB.</p>
+                    <p>Built end-to-end CRUD operations through REST endpoints. A study in how little infrastructure you really need when AWS runs the plumbing.</p>
+                    <div class="fp-tags">
+                        <span>S3</span><span>API Gateway</span><span>Lambda</span>
+                        <span>DynamoDB</span><span>REST API</span>
+                    </div>
+                </div>
+                <div class="fp-visual">
+                    <div class="arch-diagram">
+                        <div class="arch-node">Browser</div>
+                        <div class="arch-line"></div>
+                        <div class="arch-node accent">S3<small>Static Site</small></div>
+                        <div class="arch-line"></div>
+                        <div class="arch-node amber">API Gateway<small>REST</small></div>
+                        <div class="arch-line"></div>
+                        <div class="arch-node amber">Lambda<small>Handlers</small></div>
+                        <div class="arch-line"></div>
+                        <div class="arch-node red">DynamoDB<small>NoSQL</small></div>
+                    </div>
+                    <span class="fp-plate">PLATE III</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Mini projects (editorial list) -->
+        <div class="more-head">
+            <span class="section-tag">— Also in this issue</span>
+            <h3>More labs <em>&amp;</em> practice</h3>
+        </div>
+
+        <div class="mini-list">
+            <a href="#" class="mini-row reveal-flash">
+                <span class="mini-num">05</span>
+                <div class="mini-body">
+                    <h4>AWS VPC Peering &amp; Networking Labs</h4>
+                    <p>VPCs, subnets, route tables, IGW, NAT, security groups, NACLs, peering, and Transit Gateway.</p>
+                </div>
+                <span class="mini-cat">Networking</span>
+            </a>
+            <a href="#" class="mini-row reveal-flash">
+                <span class="mini-num">06</span>
+                <div class="mini-body">
+                    <h4>DevOps Tools &amp; CI/CD Practice</h4>
+                    <p>Git, GitHub, Docker, Jenkins, Kubernetes, CI/CD pipelines, and deployment workflows.</p>
+                </div>
+                <span class="mini-cat">DevOps</span>
+            </a>
+            <a href="#" class="mini-row reveal-flash">
+                <span class="mini-num">07</span>
+                <div class="mini-body">
+                    <h4>Linux Administration Practice</h4>
+                    <p>File management, permissions, users, groups, ownership, archiving, and shell commands.</p>
+                </div>
+                <span class="mini-cat">Linux</span>
+            </a>
+            <a href="#" class="mini-row reveal-flash">
+                <span class="mini-num">08</span>
+                <div class="mini-body">
+                    <h4>AI Payment &amp; Fraud Detection</h4>
+                    <p>Python, Flask, Streamlit, and ML concepts for transaction fraud classification.</p>
+                </div>
+                <span class="mini-cat">Python</span>
+            </a>
+            <a href="#" class="mini-row reveal-flash">
+                <span class="mini-num">09</span>
+                <div class="mini-body">
+                    <h4>Sales Analyzer AI</h4>
+                    <p>Interactive sales analytics app for exploring datasets and generating visual insights.</p>
+                </div>
+                <span class="mini-cat">Data</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ============ CHAPTER 05 — LEARNING ============ -->
+    <section id="learning" class="chapter chapter-dark">
+        <div class="chapter-head">
+            <div class="chapter-num">
+                <span>CHAPTER</span>
+                <strong>05</strong>
+            </div>
+            <h2 class="chapter-title">
+                The <em>horizon</em>,<br>
+                and what's <span class="outline">next</span>.
+            </h2>
+            <div class="chapter-meta">
+                <span>— Currently in study</span>
+                <span>pp. 10 – 11</span>
+            </div>
+        </div>
+
+        <div class="roadmap">
+            <div class="road-item reveal-flash"><span class="road-num">01</span><div><h3>AWS</h3><p>Cloud infrastructure, networking, security, core services.</p></div><span class="road-status">In study</span></div>
+            <div class="road-item reveal-flash"><span class="road-num">02</span><div><h3>Linux</h3><p>Administration, permissions, shell operations, servers.</p></div><span class="road-status">In study</span></div>
+            <div class="road-item reveal-flash"><span class="road-num">03</span><div><h3>Docker</h3><p>Containers, images, Dockerfiles, containerized apps.</p></div><span class="road-status">In study</span></div>
+            <div class="road-item reveal-flash"><span class="road-num">04</span><div><h3>Kubernetes</h3><p>Orchestration, deployments, services, clusters.</p></div><span class="road-status">In study</span></div>
+            <div class="road-item reveal-flash"><span class="road-num">05</span><div><h3>Jenkins</h3><p>CI/CD pipelines, automation, build workflows.</p></div><span class="road-status">In study</span></div>
+            <div class="road-item reveal-flash"><span class="road-num">06</span><div><h3>Terraform</h3><p>Infrastructure as Code, AWS automation, state management.</p></div><span class="road-status">In study</span></div>
+        </div>
+    </section>
+
+    <!-- ============ CHAPTER 06 — CONTACT / HIRE ============ -->
+    <section id="contact" class="chapter chapter-contact">
+        <div class="chapter-head">
+            <div class="chapter-num">
+                <span>CHAPTER</span>
+                <strong>06</strong>
+            </div>
+            <h2 class="chapter-title">
+                Let's <em>collaborate</em>.<br>
+                <span class="outline">Pull</span> the string.
+            </h2>
+            <div class="chapter-meta">
+                <span>— The closing act</span>
+                <span>pp. 12</span>
+            </div>
+        </div>
+
+        <div class="hire-stage">
+            <!-- Hand SVG with string -->
+            <svg class="hand-svg" viewBox="0 0 400 500" fill="none" aria-hidden="true">
+                <!-- Arm/sleeve -->
+                <path d="M160 490 L160 340 Q160 300 200 300 L240 300 Q280 300 280 340 L280 490" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.5"/>
+                <!-- Palm -->
+                <path d="M180 300 Q180 260 220 255 L260 255 Q290 258 290 285 L290 320" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <!-- Fingers -->
+                <path d="M195 290 Q190 250 200 215 Q205 200 215 205 Q220 210 218 225 L212 275" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <path d="M220 275 Q218 220 225 180 Q230 165 240 170 Q245 175 243 190 L237 265" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <path d="M245 270 Q243 215 248 170 Q252 155 262 160 Q268 165 265 180 L260 260" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <path d="M270 275 Q268 230 272 195 Q276 180 285 184 Q290 189 288 202 L283 265" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <!-- Thumb -->
+                <path d="M180 300 Q165 290 158 275 Q152 262 165 258 Q175 258 180 268" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <!-- String from fingertip -->
+                <line id="handString" x1="240" y1="160" x2="240" y2="30" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+            </svg>
+
+            <!-- The glossy button -->
+            <div class="hire-wrap">
+                <button class="hire-btn" id="hireBtn" aria-label="Open contact">
+                    <span class="hire-ring"></span>
+                    <span class="hire-core">
+                        <span class="hire-text">Hire Me</span>
+                        <span class="hire-arrow">↗</span>
+                    </span>
+                </button>
+                <div class="hire-note">
+                    <span>Click the button.</span>
+                    <svg viewBox="0 0 80 40" fill="none"><path d="M5 5 Q 30 30, 70 32" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" fill="none"/><path d="M64 28 L70 32 L66 38" stroke="currentColor" stroke-width="1" fill="none"/></svg>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-footer">
+            <div class="cf-item">
+                <span class="cf-label">Email</span>
+                <a href="mailto:badullabadulla299@gmail.com">badullabadulla299@gmail.com</a>
+            </div>
+            <div class="cf-item">
+                <span class="cf-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/badulla/" target="_blank" rel="noopener">/in/badulla ↗</a>
+            </div>
+            <div class="cf-item">
+                <span class="cf-label">GitHub</span>
+                <a href="https://github.com/maxi00602" target="_blank" rel="noopener">@maxi00602 ↗</a>
+            </div>
+            <div class="cf-item">
+                <span class="cf-label">Resume</span>
+                <a href="resume.pdf" download>Download PDF ↓</a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ============ CONTACT OVERLAY ============ -->
+<div class="contact-overlay" id="contactOverlay" aria-hidden="true">
+    <button class="co-close" id="coClose" aria-label="Close">×</button>
+    <div class="co-inner">
+        <span class="co-meta">— Direct line</span>
+        <h3 class="co-title">Let's build<br><em>something.</em></h3>
+        <p class="co-lead">Open to entry-level AWS Cloud, Cloud Engineering, and DevOps opportunities. Full-time, internship, or contract.</p>
+        <div class="co-channels">
+            <a href="mailto:badullabadulla299@gmail.com" class="co-channel">
+                <span>Email</span>
+                <strong>badullabadulla299@gmail.com</strong>
+            </a>
+            <a href="https://www.linkedin.com/in/badulla/" target="_blank" rel="noopener" class="co-channel">
+                <span>LinkedIn</span>
+                <strong>/in/badulla ↗</strong>
+            </a>
+            <a href="https://github.com/maxi00602" target="_blank" rel="noopener" class="co-channel">
+                <span>GitHub</span>
+                <strong>@maxi00602 ↗</strong>
+            </a>
+            <a href="resume.pdf" download class="co-channel">
+                <span>Resume</span>
+                <strong>Download PDF ↓</strong>
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+    <div class="footer-top">
+        <div class="footer-mast">
+            <span class="foot-label">— The end</span>
+            <h3>Thanks for reading.<br>Now <em>let's build.</em></h3>
+        </div>
+        <div class="footer-info">
+            <div><span>Vol.</span><strong>01</strong></div>
+            <div><span>Year</span><strong id="year">2025</strong></div>
+            <div><span>Pages</span><strong>12</strong></div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© Badulla Kalagotla · Hyderabad, India</span>
+        <span>Designed &amp; coded with intention.</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
