@@ -6,3 +6,14 @@ jobs:
            steps:
              - name: game of thrones
                run: echo "hello game of thrones"
+    bye:
+        runs-on: ubuntu-latest
+        steps:
+            - name: house of dragons
+              run: echo "hello targareans"
+    good:
+        runs-on: ubuntu-latest
+        steps:
+            - name: presequel
+              run: echo "lets fuck kalesi"
+              
