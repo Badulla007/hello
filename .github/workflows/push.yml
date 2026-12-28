@@ -1,5 +1,10 @@
 name: badulla
-on: push
+on: 
+    workflow_dispatch:
+        inputs:
+            departments:
+                required: true
+                default: dev 
 env:
     App_name: badulla
 jobs:
@@ -11,17 +16,17 @@ jobs:
              - name: game of thrones
                env: 
                   App_name: happy
-               run: echo "hello game of thrones $App_name"
+               run: echo "hello game of thrones ${{inputs.departments}}"
     bye:
         runs-on: ubuntu-latest
         needs: hello
         steps:
-            - name: house of dragons
-              run: echo "hello targareans $App_name"
+            - name: house of dragons     
+              run: echo "hello targareans ${{inputs.departments}}"
     good:
         runs-on: ubuntu-latest
         needs: bye
         steps:
             - name: presequel
-              run: echo "lets fuck kalesi $App_name"
+              run: echo "lets fuck kalesi ${{inputs.departments}}"
 
