@@ -1,0 +1,15 @@
+name: onpushbranches
+on:
+    push:
+        branches:
+            - main
+    pull_request:
+        branches:
+            - main
+jobs:
+    branches:
+        runs-on: ubuntu-latest
+        steps:
+            - name: badulla
+              run: echo "lets get them back dude"
+              
