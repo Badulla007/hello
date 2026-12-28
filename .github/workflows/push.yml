@@ -9,6 +9,8 @@ jobs:
             App_name: lets fuck
            steps:
              - name: game of thrones
+               env: 
+                  App_name: happy
                run: echo "hello game of thrones $App_name"
     bye:
         runs-on: ubuntu-latest
