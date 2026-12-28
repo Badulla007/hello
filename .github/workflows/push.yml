@@ -16,7 +16,7 @@ jobs:
              - name: game of thrones
                env: 
                   App_name: happy
-               run: echo "hello game of thrones ${{inputs.departments}}"
+               run: echo "hello game of thrones ${{vars.badulla}}"
     bye:
         runs-on: ubuntu-latest
         needs: hello
